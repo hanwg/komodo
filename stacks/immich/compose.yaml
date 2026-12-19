@@ -73,5 +73,6 @@ services:
       disable: false
 
 volumes:
+  cache:
   model-cache:
   haproxy:
